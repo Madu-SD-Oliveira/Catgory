@@ -1,6 +1,14 @@
 # Category - Task Manager (Base Version)
 
-**Catgory** is a simple and efficient task management application built with **Jetpack Compose**. This initial version focuses on the core of the application: allowing users to organize their daily tasks through a robust architecture and a responsive interface.
+  **Catgory** is a simple and efficient task management application built with **Jetpack Compose**. This initial version focuses on the core of the application: allowing users to organize their daily tasks through a robust architecture and a responsive interface.
+
+
+<div align="center">
+  
+| Demo |
+| :---: |
+|<img width="421" height="865" alt="image" src="https://github.com/user-attachments/assets/e2afece3-8767-4bbe-b935-5d911dd5ddc5" /> | 
+</div>
 
 ## 🚀 Main Features
 
